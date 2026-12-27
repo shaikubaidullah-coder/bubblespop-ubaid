@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#8EAB9D">
+
+  <title>Shaik Ubaidullah — Virtual Bubble Wrap | Pop &amp; Vibe</title>
+  <meta name="description" content="Pop bubbles non-stop. Shaik Ubaidullah's chill stress-relief corner on the web — built with good vibes.">
+  <meta name="keywords" content="Shaik Ubaidullah, buildwithubaid, bubble pop, bubble wrap popping, relax, vibes">
+  <meta name="robots" content="index,follow">
+
+  <!-- META Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shaik Ubaidullah — Virtual Bubble Wrap">
+  <meta property="og:image" content="bubblespop/tw.jpg">
+  <meta property="og:description" content="Pop bubbles non-stop. Chill stress-relief corner by Shaik Ubaidullah (@buildwithubaid).">
+  <meta property="og:site_name" content="Shaik Ubaidullah — Bubble Pop">
+
+  <!-- META Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shaik Ubaidullah — Virtual Bubble Wrap">
+  <meta name="twitter:description" content="Pop bubbles non-stop. Chill stress-relief corner by Shaik Ubaidullah (@buildwithubaid).">
+  <meta name="twitter:image" content="bubblespop/tw.jpg">
+
+  <!-- Favicons -->
+  <link rel="icon" href="bubblespop/fav/favicon-16x16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="bubblespop/fav/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="bubblespop/fav/favicon-96x96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="bubblespop/fav/favicon-192x192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" sizes="57x57" href="bubblespop/fav/apple-touch-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="bubblespop/fav/apple-touch-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="bubblespop/fav/apple-touch-icon-180x180.png">
+
+  <link rel="stylesheet" href="bubblespop/style.css">
+
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <audio id="sound1" src="bubblespop/bubbles1.mp3" preload="auto"></audio>
+  <audio id="sound2" src="bubblespop/bubbles2.mp3" preload="auto"></audio>
+  <audio id="sound3" src="bubblespop/bubbles3.mp3" preload="auto"></audio>
+  <audio id="sound4" src="bubblespop/bubbles4.mp3" preload="auto"></audio>
+  <audio id="sound5" src="bubblespop/bubbles5.mp3" preload="auto"></audio>
+  <audio id="sound6" src="bubblespop/bubbles6.mp3" preload="auto"></audio>
+  <audio id="sound7" src="bubblespop/bubbles7.mp3" preload="auto"></audio>
+
+  <!-- Top-left: Personal brand badge -->
+  <a class="brand-badge" href="https://x.com/buildwithubaid" target="_blank" rel="noopener noreferrer" aria-label="Shaik Ubaidullah on X">
+    <span class="brand-mark">SU</span>
+    <span class="brand-text">
+      <strong>shaik ubaidullah</strong>
+      <small>@buildwithubaid</small>
+    </span>
+  </a>
+
+  <!-- Top-right: Vibe controls + corner badge -->
+  <div class="vibe-hud" aria-label="Bubble controls">
+    <span class="hud-pill" id="pop-counter" title="Total bubbles popped">pops: <strong>0</strong></span>
+    <button class="hud-btn" id="sound-toggle" type="button" aria-pressed="true" title="Toggle pop sound (M)">sound: on</button>
+    <button class="hud-btn" id="reset-btn" type="button" title="Fresh bubble sheet (R)">reset</button>
+  </div>
+
+  <!-- Bottom-left: Personal vibe signature -->
+  <div class="foot">
+    <span>just vibes &amp; infinite bubbles</span>
+  </div>
+
+  <!-- Bottom-right: Personal social links -->
+  <div id="shar" class="social-links" aria-label="Connect with Shaik Ubaidullah">
+    <a href="https://www.instagram.com/shaik.ubaidullah_/" target="_blank" rel="noopener noreferrer" title="Instagram — @shaik.ubaidullah_" aria-label="Instagram">
+      <img class="icons" src="bubblespop/share/instagram-circle.svg" alt="Instagram">
+    </a>
+    <a href="https://x.com/buildwithubaid" target="_blank" rel="noopener noreferrer" title="X — @buildwithubaid" aria-label="X">
+      <img class="icons" src="bubblespop/share/twitter-circle.svg" alt="X">
+    </a>
+    <br>
+    <span class="connect-label">connect:</span>
+    <a href="https://www.facebook.com/shaik.ubaidulllah/" target="_blank" rel="noopener noreferrer" title="Facebook — Shaik Ubaidullah" aria-label="Facebook">
+      <img class="icons" src="bubblespop/share/facebook-circle.svg" alt="Facebook">
+    </a>
+    <a href="https://www.linkedin.com/in/shaik-ubaidullah-610284394/" target="_blank" rel="noopener noreferrer" title="LinkedIn — Shaik Ubaidullah" aria-label="LinkedIn">
+      <img class="icons" src="bubblespop/share/linkedin-circle.svg" alt="LinkedIn">
+    </a>
+  </div>
+
+  <div id="screen"></div>
+
+  <div id="images">
+    <img src="bubblespop/frame0.webp" alt="">
+    <img src="bubblespop/frame1.webp" alt="">
+    <img src="bubblespop/frame2.webp" alt="">
+    <img src="bubblespop/frame3.webp" alt="">
+    <img src="bubblespop/frame4.webp" alt="">
+    <img src="bubblespop/frame5.webp" alt="">
+    <img src="bubblespop/frame6.webp" alt="">
+  </div>
+
+  <script src="bubblespop/script.js"></script>
+
+</body>
+</html>
